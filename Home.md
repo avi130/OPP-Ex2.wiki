@@ -11,6 +11,6 @@ The goal of the project is to:
 
 in addition the project contains 2 JUnit for the class DGraph and class Graph_algo.  
 
-![](images/graph2.png)  
+![](https://github.com/avi130/OPP-Ex2/blob/master/images/graph2.png)
 
 
