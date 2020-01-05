@@ -1,6 +1,6 @@
 **This class implements the interface node_data.**
 
-### every Nodes contains:  
+### every Node contains:  
 **int key** - The ID of the node.  
 **Point3D location** - The location of the node.  
 **int value** - holds the weight of the node(for the algoritm).  
