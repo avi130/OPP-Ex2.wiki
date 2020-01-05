@@ -13,6 +13,7 @@ the gui_graph opens a window with a drawing of your graph.
 * you can also connect between Existing nodes.  
 * The automatic weight that each edge you create in the graph will be 10(can be change with the Change button)  
 
+![](https://github.com/avi130/OPP-Ex2/blob/master/images/hello%20world.png)
 
 **Menu bar options:**
 
